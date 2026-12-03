@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+assert __spec__.parent is not None
+
 __lazy_modules__ = {
     "pathlib",
     f"{__spec__.parent.rsplit('.', 1)[0]}.info",
