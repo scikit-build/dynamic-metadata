@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+__lazy_modules__ = {"ast", "pathlib", f"{__spec__.parent}"}
+
 import ast
 from pathlib import Path
 from typing import TYPE_CHECKING, Any

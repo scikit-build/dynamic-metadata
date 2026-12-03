@@ -1,5 +1,11 @@
 from __future__ import annotations
 
+__lazy_modules__ = {
+    "pathlib",
+    f"{__spec__.parent.rsplit('.', 1)[0]}.info",
+    f"{__spec__.parent}",
+}
+
 import re
 from pathlib import Path
 from typing import TYPE_CHECKING, Any

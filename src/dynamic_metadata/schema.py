@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+__lazy_modules__ = {"importlib", "json", "typing"}
+
 import json
 from importlib import resources
 from typing import Any

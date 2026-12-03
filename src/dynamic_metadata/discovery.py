@@ -7,6 +7,8 @@ Not part of the minimum a backend needs to resolve dynamic metadata (that is
 
 from __future__ import annotations
 
+__lazy_modules__ = {f"{__spec__.parent}._compat", f"{__spec__.parent}.loader"}
+
 from ._compat import metadata
 from .loader import PROVIDER_GROUP, _entry_point_dist
 

@@ -1,5 +1,16 @@
 from __future__ import annotations
 
+__lazy_modules__ = {
+    "argparse",
+    "json",
+    "pathlib",
+    f"{__spec__.parent}._compat",
+    f"{__spec__.parent}.discovery",
+    f"{__spec__.parent}.errors",
+    f"{__spec__.parent}.loader",
+    f"{__spec__.parent}.protocols",
+}
+
 import argparse
 import json
 from pathlib import Path
