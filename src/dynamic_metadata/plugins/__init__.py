@@ -1,5 +1,9 @@
 from __future__ import annotations
 
+assert __spec__.parent is not None
+
+__lazy_modules__ = {"collections.abc", f"{__spec__.parent.rsplit('.', 1)[0]}.info"}
+
 import typing
 from collections.abc import Callable, Mapping
 

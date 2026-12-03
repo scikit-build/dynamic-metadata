@@ -1,5 +1,18 @@
 from __future__ import annotations
 
+__lazy_modules__ = {
+    "collections.abc",
+    "difflib",
+    "importlib.machinery",
+    "inspect",
+    "pathlib",
+    "types",
+    f"{__spec__.parent}._compat",
+    f"{__spec__.parent}.errors",
+    f"{__spec__.parent}.info",
+    f"{__spec__.parent}.protocols",
+}
+
 import dataclasses
 import difflib
 import importlib

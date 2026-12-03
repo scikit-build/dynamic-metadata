@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+__lazy_modules__ = {"importlib.metadata"}
+
 import importlib.metadata
 import re
 from typing import TYPE_CHECKING, Any

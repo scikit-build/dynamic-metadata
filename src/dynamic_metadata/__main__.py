@@ -1,20 +1,31 @@
 from __future__ import annotations
 
+__lazy_modules__ = {
+    "argparse",
+    "dynamic_metadata._compat",
+    "dynamic_metadata.discovery",
+    "dynamic_metadata.errors",
+    "dynamic_metadata.loader",
+    "dynamic_metadata.protocols",
+    "json",
+    "pathlib",
+}
+
 import argparse
 import json
 from pathlib import Path
 from typing import TYPE_CHECKING, cast
 
-from ._compat import tomllib
-from .discovery import list_providers
-from .errors import DynamicMetadataError
-from .loader import resolve
-from .protocols import BUILD_STATES
+from dynamic_metadata._compat import tomllib
+from dynamic_metadata.discovery import list_providers
+from dynamic_metadata.errors import DynamicMetadataError
+from dynamic_metadata.loader import resolve
+from dynamic_metadata.protocols import BUILD_STATES
 
 if TYPE_CHECKING:
     from collections.abc import Sequence
 
-    from .protocols import BuildState
+    from dynamic_metadata.protocols import BuildState
 
 __all__ = ["main"]
 
