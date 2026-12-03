@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+# pylint: disable=duplicate-code
+
 assert __spec__.parent is not None
 
 __lazy_modules__ = {
